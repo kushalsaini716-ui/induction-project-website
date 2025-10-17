@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- / <link rel="stylesheet" href="style.CSS">      as i use external css -->
+
+    <style>
+        body {
+            background-color: #050404;
+            margin: 0%;
+            padding: 0%;
+            color: white;
+        }
+
+
+        /* Header section*/
+
+        .ul1 {
+            display: flex;
+            color: white;
+            justify-content: flex-end;
+        }
+
+        .ul1 li {
+            margin: 18px;
+            padding: 18px;
+            list-style: none;
+            font-size: 21px;
+        }
+
+
+        .had hr {
+            position: relative;
+            top: -30px;
+        }
+
+
+
+        #logo {
+            position: relative;
+            right: 518px;
+            border-radius: 10px;
+            width: 45px;
+            height: 48;
+            margin: 23px;
+        }
+
+        .nave {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .nave:hover {
+            text-decoration: underline;
+            background-color: #d9c4b1;
+            border-radius: 6px;
+            padding: 6px;
+
+        }
+
+
+        /* section 1*/
+
+        .thgt {
+            display: flex;
+            color: white;
+            margin: 20px;
+            padding: 36px;
+        }
+
+        .thgt img {
+            width: 400px;
+            height: 400px;
+            border-radius: 20px;
+            border: #ad6c6c;
+            border-width: 10px;
+        }
+
+        .right {
+            display: flex;
+            flex-direction: column;
+            color: white;
+        }
+
+        .right button {
+            width: 130px;
+            height: 40px;
+            border-radius: 10px;
+            background: #e2a6a1;
+        }
+
+        #viewstore {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, .12);
+            color: #e1e7f5;
+            box-shadow: 0 6px 18px var(--ring);
+        }
+
+        .shop-div {
+            display: flex;
+            justify-content: center;
+            padding-left: 16px;
+        }
+
+        .right button:hover {
+
+            width: 135px;
+            height: 45px;
+            border-radius: 10px;
+            background: #e2a6a1;
+            cursor: pointer;
+        }
+
+        .thgt h1 {
+            font-size: 50px;
+            display: flex;
+            align-items: center;
+            padding-left: 122px;
+            height: 175px;
+            white-space: nowrap;
+            overflow: hidden;
+
+        }
+
+        @keyframes typing {
+            from {
+                width: 0;
+            }
+
+            to {
+                width: 18ch;
+            }
+        }
+
+        @keyframes blink {
+            50% {
+                border-color: transparent;
+            }
+        }
+
+        .cart img {
+            width: 40px;
+            border-radius: 10px;
+            margin: 30px;
+            /* margin-left: 598px; */
+
+        }
+
+        .cart img:hover {
+            width: 45px;
+        }
+
+        .search img {
+            width: 40px;
+            border-radius: 10px;
+            margin: 30px;
+        }
+
+        .search img:hover {
+            width: 45px;
+        }
+
+
+        .spbtn:hover {
+            width: 123px;
+            height: 50px;
+        }
+
+        .column {
+            display: flex;
+            padding-left: 30px;
+            justify-content: space-between;
+
+        }
+
+        .column a {
+            margin: 10px;
+            font-size: 20px;
+            text-decoration: none;
+            text-align: center;
+            border: 8px solid #d6acac;
+            border-radius: 16px;
+            background-color: #d3bebe;
+
+        }
+
+        .column a span {
+            color: white;
+            background: rgba(0, 0, 0, .45);
+            border: 1px solid rgba(255, 255, 255, .12);
+            padding: 8px 12px;
+            border-radius: 12px;
+            backdrop-filter: blur(4px);
+        }
+
+        .column a img {
+            width: 214px;
+            height: 250px;
+            padding: 12px;
+
+
+        }
+
+        .column a img:hover {
+            width: 220px;
+            height: 255px;
+            transition: .5s;
+        }
+
+        .catgroies h2 {
+            font-size: 39px;
+            color: #de9797;
+            text-align: center;
+        }
+
+
+        /*  section 2*/
+
+        .detail {
+            height: auto;
+            width: 80%;
+            justify-content: center;
+            background-color: #c59595;
+            border: 2px solid pink;
+            border-radius: 10px;
+        }
+
+        .sec2 {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 40px;
+
+        }
+
+        .sale {
+            background: #050303;
+            left: 38px;
+            height: auto;
+            display: flex;
+
+            position: relative;
+            width: 93%;
+            border-radius: 17px;
+            justify-content: space-around;
+
+        }
+
+        .sale h1 {
+            font-size: 12px;
+            color: #ffffff;
+            box-sizing: border-box;
+            white-space: nowrap;
+            animation: scroll 5s linear infinite;
+
+        }
+
+        @keyframes scroll {
+            from {
+                transform: translateX(-200%);
+            }
+
+            to {
+                transform: translateX(200%);
+            }
+        }
+
+        .value {
+            position: relative;
+            margin-top: 25px;
+            margin-bottom: 25px;
+            font-size: 25px;
+        }
+
+        .explore {
+            background-color: #3375cf;
+            font-size: 11px;
+            border-radius: 20px;
+            width: 20%;
+            display: flex;
+            justify-content: space-around;
+            color: white;
+            position: relative;
+            left: 20px;
+            cursor: pointer;
+        }
+
+        .explore:hover {
+            background-color: #070404;
+        }
+
+        /* section 3 */
+
+        .sec3 {
+            width: 80%;
+            display: flex;
+            align-items: center;
+            padding: 26px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, rgba(59, 130, 246, .12), rgba(230, 57, 70, .12));
+            border: 1px solid rgba(255, 255, 255, .08);
+            margin-top: 40px;
+            margin-left: 124px;
+
+        }
+
+        .offers h1 {
+            font-size: 33px;
+        }
+
+        .mailinput {
+            flex: 1;
+            padding: 14px 14px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, .12);
+            background: #0f1219;
+            color: #eaf0fb;
+            outline: none;
+        }
+
+        .subscribe {
+            display: inline-flex;
+            padding: 14px 18px;
+            border-radius: 14px;
+            background: #a54d4d;
+            color: white;
+            font-weight: 600;
+            border: 0;
+        }
+
+        .mailcontent {
+            position: relative;
+            top: 60px;
+            left: 67px;
+        }
+
+        .mail {
+            color: white;
+            display: flex;
+            justify-content: space-around;
+            position: relative;
+        }
+
+        .end {
+            margin-top: 100px;
+        }
+
+        /*  section 4*/
+        .foot {
+            color: #aab4c6;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .endlogo img {
+            position: relative;
+            top: 29px;
+            left: 22px;
+            border-radius: 10px;
+            width: 45px;
+            height: 48;
+            margin: 23px;
+            margin-right: 518px;
+        }
+
+        .endlogo span h1 {
+            margin: 15px;
+            position: relative;
+            left: 26px;
+        }
+
+        .insta {
+            display: flex;
+            margin-left: 32px;
+        }
+
+        .insta a {
+            display: grid;
+            place-items: center;
+            margin: 10px;
+            width: 36px;
+            height: 36px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, .08);
+            background: #141822;
+            text-decoration: none;
+            color: white;
+
+        }
+
+        .copyright h1 {
+            font-size: 15px;
+            margin-left: 42px;
+
+        }
+
+        .endsec2 {
+            display: flex;
+            position: relative;
+            top: 52px;
+            left: 146px;
+        }
+
+        .endpart {
+            display: flex;
+            flex-direction: column;
+            margin: 32px;
+
+        }
+
+        .endpart strong {
+            margin-bottom: 10px;
+            font-size: 21px;
+        }
+
+        .endpart a {
+            font-size: 18px;
+            color: #aab4c6;
+            text-decoration: none;
+        }
+    </style>
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ks shoes</title>
+</head>
+
+<body>
+    <header class="had" id="head">
+        <nav class="name">
+
+            <ul class="ul1">
+                <div><img src="Adidas Samba 👟.jpeg" id="logo" alt="logo"></img></div>
+                <li> <a class="nave"
+                        href="https://www.amazon.in/ATHCO-White-Black-Running-Shoes_09-ATHDIP-8/dp/B0DT9F2WM2/ref=sr_1_21_sspa?adgrpid=64475670368&dib=eyJ2IjoiMSJ9.0diz_E1y2RWA1U06y_O1TJGwM1-Yf2U7745-XjRITVgMRHa7TSze5Z1caFlPWBCP-58k3pLdwWTXp-t5LEKarM_0ACvu2F_LKxJhYvwpe144pYFlRVtPI4oZDIsBX3P8ih6rdTvBlaMOcJJqgMcM7IG5t3G5I21LEdq5JjcQ7wwC-LCF6KvsGo-4u8a19ij1M9qcJt93YmG5ZhvpFcGsKHuduHTsCfnCDgqIAO_s_34RJPiWUfV4PZ6Q0fvABlrUqZVulvRLD2XzZtNA4MGNOl-2bLRYCCzWWqG6rzASXXU.DnWc1-8byl41R-9DaxOanpLpVfjJNuHV0NopLSERrg4&dib_tag=se&ext_vrnc=hi&hvadid=590593835457&hvdev=c&hvlocphy=1007799&hvnetw=g&hvqmt=e&hvrand=16903287970720443544&hvtargid=kwd-694970439&hydadcr=22282_2255478&keywords=amazon%2Bshoes&mcid=bfe898e042db3906a242fa461578f82b&nsdOptOutParam=true&qid=1755873631&sr=8-21-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1&psc=1">HOME</a>
+                </li>
+                <li><a class="nave" href="">MEN</a></li>
+                <li><a class="nave" href="">WOMEN</a></li>
+                <li><a class="nave" href="">KIDS</a></li>
+                <li><a class="nave" href="">SPORTS</a></li>
+                <li><a class="nave" href="">SALE</a></li>
+                <div><a href="" class="cart"><img src="scart.jpeg" alt="cart"></a></div>
+                <div><a href="" class="search"><img src="searchlogo.jpeg" alt="search"></a></div>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <hr>
+        </nav>
+    </header>
+
+
+    <section>
+        <div class="thgt">
+
+            <div><img src="download (1).jpeg" alt="img"></div>
+            <div class="right">
+                <div>
+                    <h1>
+                        Step into comfort, walk out in style.
+                    </h1>
+                </div>
+                <div class="shop-div">
+                    <button id="shopnw">SHOP NOW</button>
+                    <button id="viewstore">VIEW STORE</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="catgroies" id="catg">
+        <h2>
+            Shope by category
+        </h2>
+        <div class="column">
+            <a href="" class="ctg-alink"> <img src="men.jpeg" alt=""><span> MEN</span> </a>
+            <a href="" class="ctg-alink"><img src="women.jpeg" alt=""> <span>WOMEN</span></a>
+            <a href="" class="ctg-alink"><img src="sports.jpeg" alt=""><span>SPORTS</span></a>
+            <a href="" class="ctg-alink"><img src="sneakers.jpeg" alt=""><span>SNEAKERS</span></a>
+            <a href="" class="ctg-alink"><img src="formal.jpeg" alt=""><span>CASUAL</span></a>
+
+
+
+        </div>
+    </section>
+
+    <section class="sec2" id="section2">
+        <div class="detail">
+            <div class="sale">
+                <h1>Sale . 30% off</h1>
+            </div>
+            <div class="value">
+                End of Season: Limited Time
+                Grab your favorite pairs before they’re gone. Free returns within 7 days. Terms apply. "Step up your
+                style – Shoes on SALE now!"
+            </div>
+            <div class="explore">
+                <h1> Explore collection</h1>
+            </div>
+        </div>
+
+
+    </section>
+
+
+    <section class="sec3">
+        <div class="mail">
+            <div class="offers">
+                <h1>Get exclusive drops & offers</h1>
+                <h2> Join our list and be the first to know about new releases and special deals.</h2>
+            </div>
+            <div class="mailcontent">
+                <span class="mailbox">
+                    <input class="mailinput" type="email" name="email" placeholder="Enter your email" required=""
+                        fdprocessedid="6fk1bb">
+                </span>
+                <span class="subscribe">
+                    Subscribe
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <hr class="end">
+
+    <footer class="foot">
+        <div class="endsec1">
+            <div class="endlogo">
+                <img src="Adidas Samba 👟.jpeg" alt="logo">
+                <span>
+                    <h1>Quality footwear for every move. Free shipping over ₹999.</h1>
+                </span>
+            </div>
+            <div class="insta">
+                <a href="">⌁</a>
+                <a href="">✕</a>
+                <a href="">f</a>
+
+            </div>
+            <div class="copyright">
+                <h1>
+                    © 2025 SneakFit. All rights reserved.
+                </h1>
+            </div>
+        </div>
+
+        <div class="endsec2">
+            <div class="endpart">
+                <strong>Company</strong>
+                <a href="#">about</a>
+                <a href="#">careers</a>
+                <a href="#">stores</a>
+            </div>
+            <div class="endpart">
+                <strong>support </strong>
+                <a href="#">EAQs</a>
+                <a href="#">Returns</a>
+                <a href="#">shipping</a>
+            </div>
+            <div class="endpart">
+                <strong>legal</strong>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Accessibility</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scrift.js"></script>
+
+    <script>
+        console.log("hello world")
+        var a = 90;
+        var b = "kushal"
+        var line = 'this task is very easy and complicated at the same time '
+        console.log(a, b);
+        console.log(a++);
+        console.log(a, b);
+        var len = b.length;
+        console.log(`length of name is ${len}`);
+        var position = line.indexOf('as');
+        console.log(position)
+    </script>
+</body>
+
+</html>
